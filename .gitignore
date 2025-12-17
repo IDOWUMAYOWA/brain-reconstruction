@@ -1,0 +1,7 @@
+# Data & models
+data/
+checkpoints/
+results/
+*.npy
+*.pt
+
